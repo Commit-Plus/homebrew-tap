@@ -1,6 +1,6 @@
 cask "commit-plus" do
-  version "1.1.31"
-  sha256 "80fba1c592f2ed51b1ab7b503fb0e76c7198d44debfd026d6048f79f24836893"
+  version "1.1.32"
+  sha256 "3cfd25c17564233a38b33826be46fe55b4f69732d077b28463d12049936d8a6b"
 
   url "https://github.com/Commit-Plus/commit-plus/releases/download/v#{version}/Commit+-#{version}-arm64.dmg"
   name "Commit+"
